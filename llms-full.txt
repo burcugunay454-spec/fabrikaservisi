@@ -1,0 +1,194 @@
+# Fabrika Servisi
+
+> Buzdolabı, çamaşır, kurutma, bulaşık makinesi ve fırın için yerinde arıza tespiti ve onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
+
+Fabrika Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+
+# Beyaz eşyada planlı, kayıtlı ve şeffaf servis
+
+Buzdolabı, çamaşır makinesi, kurutma makinesi, bulaşık makinesi ve fırın için yerinde arıza tespiti ve onarım. Her iş aynı sırayla yürür: kontrol, bilgilendirme, onay, uygulama ve belge.
+Servis talep edin Sürecimizi inceleyin
+Bağımsız özel teknik servistir. Hiçbir üreticinin fabrikası, yetkili servisi veya bayisi değildir.
+
+Yerinde tespit Cihaz bulunduğu yerde kontrol edilir.
+Önceden tutar Ücret işlemden önce bildirilir.
+Onaylı işlem Siz onaylamadan onarım başlamaz.
+Yazılı belge Yapılan iş ve ödeme belgelenir.
+
+## Hizmet verilen cihazlar
+
+Her cihaz için belirlenmiş bir kontrol sırası izlenir. Böylece tespit, tahmine değil ölçüme dayanır.
+
+### Buzdolabı ve derin dondurucu
+
+Üst bölme soğutmuyor, arka duvar buzlanıyor, dolap durmadan çalışıyor ya da tabanda su birikiyor.
+Kontrol sırası: kapı contası, fan, sensör, rezistans, termostat, kompresör.
+
+### Çamaşır makinesi
+
+Su boşalmıyor, sıkmada gezinti yapıyor, kapak kilidi açılmıyor, tamburdan metalik ses geliyor.
+Kontrol sırası: pompa, kapak kilidi, amortisör, rulman, kayış, motor.
+
+### Kurutma makinesi
+
+Program bitiyor ama çamaşır nemli; makine ısınmıyor ya da kısa süre sonra duruyor.
+Kontrol sırası: hava yolu ve filtre, nem sensörü, kayış, ısıtma grubu.
+
+### Bulaşık makinesi
+
+Bardaklar mat çıkıyor, dipte su kalıyor, deterjan kutusu açılmıyor, makine su almıyor.
+Kontrol sırası: filtre, püskürtme kolları, su giriş ventili, yıkama pompası.
+
+### Fırın ve ocak
+
+Alt ısıtma çalışmıyor, sıcaklık tutmuyor, elektrikli göz ısınmıyor, fan sürtüyor.
+Kontrol sırası: rezistans, termostat, program düğmesi, fan motoru.
+
+## Servis süreci
+
+Talepten teslime kadar beş adım.
+
+### Talep
+
+Cihazın türünü, belirtiyi ve bulunduğunuz yeri söylersiniz.
+
+### Randevu
+
+Bölge teyit edilir, gün ve saat aralığı birlikte seçilir.
+
+### Ölçüm
+
+Parça sökülmeden önce elektriksel ve mekanik kontrol yapılır.
+
+### Onay
+
+Arıza, parça ve tutar anlatılır. Kararı siz verirsiniz.
+
+### Deneme
+
+Onarım sonrası cihaz yanınızda çalıştırılır, belge verilir.
+
+## Çalışma ilkelerimiz
+
+Her serviste geçerli olan dört kural.
+
+### Açıklık
+
+Arızanın nedeni cihazın başında gösterilir ve teknik olmayan bir dille anlatılır.
+
+### Ölçülülük
+
+Temizlik ya da ayarla çözülen bir sorun için parça değişimi önerilmez.
+
+### Güvenlik
+
+Elektrik ve su bağlantısı kesilmeden cihaz açılmaz; iş bitiminde tekrar denenir.
+
+### Gizlilik
+
+Adres ve iletişim bilginiz yalnız servis kaydı için kullanılır, pazarlama için paylaşılmaz.
+
+## Belirtiden parçaya
+
+Tablo bir ön fikir verir, teşhisin yerini tutmaz. Aynı belirti birden fazla parçadan kaynaklanabilir.
+Gördüğünüz
+Akla gelen parçalar
+Sizin bakabileceğiniz
+
+Makine su almıyor
+Giriş ventili, seviye anahtarı, kapak kilidi
+Musluğun açık, hortumun kırıksız olduğundan emin olun.
+
+Sıkma yapmıyor
+Pompa, kayış, motor kömürü
+Yükü azaltın, çamaşırları elle dağıtın, tekrar deneyin.
+
+Dolap soğutmuyor
+Fan, sensör, termostat, kompresör
+Kapı contasına kâğıt sıkıştırın; kolay çıkıyorsa conta zayıftır.
+
+Sigorta atıyor
+Rezistans, motor, kablo grubu
+Cihazı prizden çekin ve yeniden denemeyin.
+
+Bulaşık kirli çıkıyor
+Yıkama pompası, püskürtme kolu, rezistans
+Filtreyi yıkayın, kol deliklerini kürdanla açın.
+
+Fırın geç ısınıyor
+Rezistans, termostat, kapı contası
+Kapının dört köşeden eşit kapandığına bakın.
+
+## Onarmak mı, yenilemek mi?
+
+Her cihaz onarılmayı hak etmez. Karar verirken şu iki listeyi yan yana koyun.
+
+### Onarım mantıklı
+
+Arıza tek bir parçada ve gövde sağlam.
+Cihaz bugüne kadar düzenli çalıştı.
+Parçanın tedarik edilebildiği doğrulandı.
+Onarım bedeli, benzer bir cihazın yanında küçük kalıyor.
+
+### Yenisini düşünün
+
+Aynı arıza kısa arayla yineleniyor.
+Gövdede çürüme ya da soğutma devresinde ciddi kaçak var.
+Parça artık üretilmiyor.
+Cihaz, evin elektrik faturasında belirgin yer tutuyor.
+
+## Ücret nasıl oluşur?
+
+Arızayı görmeden fiyat söylemiyoruz; çünkü aynı belirti bazen bir temizlikle, bazen bir parçayla çözülür.
+
+Tespit
+Kontrol veya yol ücreti varsa randevu verilirken açıkça söylenir.
+
+Parça
+Türü ve tutarı, takılmadan önce paylaşılır. Sökülen parçayı görmek isteyebilirsiniz.
+
+İşçilik
+Sökme, takma ve deneme için tek kalem olarak bildirilir.
+
+Vazgeçme
+Teklifi kabul etmezseniz onarıma başlanmaz.
+
+## Önerilen bakım takvimi
+
+Haftalık Çamaşır makinesinin kapak körüğünü kurulayın, kapağı aralık bırakın.
+Aylık Pompa ve bulaşık filtresini yıkayın; kurutma makinesinin filtresini elektrik süpürgesiyle alın.
+Mevsimlik Buzdolabının arkasındaki tozu, fişi çekip yumuşak fırçayla temizleyin.
+Yıllık Su hortumlarını çatlak için inceleyin, fırın contasını elle yoklayın.
+
+## Kurumsal bilgilendirme
+
+“Fabrika Servisi” bir site adıdır. Bu site bir üretici fabrikasına bağlı değildir, hiçbir marka adına konuşmaz ve marka adı ya da logosu kullanmaz.
+Cihazınızın garantisi sürüyorsa önce garanti belgenizde yazan yetkili servise başvurun. Garanti dışındaki bir müdahale, garanti hakkınızı etkileyebilir.
+
+## Sık sorulan sorular
+
+Aradığınız yanıt burada değilse bize doğrudan sorun.
+
+Parçayı ben alsam takar mısınız?
+Parçanın cihaza uygun olduğu doğrulanırsa konuşulabilir. Uygun olmayan parça yeni bir arızaya yol açabileceği için önce model etiketine bakılması gerekir.
+
+Model etiketi nerede bulunur?
+Çamaşır ve bulaşık makinesinde genellikle kapağın iç kenarında, buzdolabında sebzeliğin yanında, fırında kapı açıldığında görünen çerçevededir.
+
+Parça bulunamazsa ne olur?
+Durum size bildirilir. Seçenekleriniz anlatılır, onayınız olmadan farklı bir işlem yapılmaz.
+
+Cihazım garantide, size başvurabilir miyim?
+Garanti sürerken önce üreticinin yetkili servisine başvurmanızı öneririz. Biz yetkili servis değiliz ve garanti işlemi yapamayız.
+
+Telefonda kesin fiyat alabilir miyim?
+Hayır. Ücret, arızanın yerinde tespitinden sonra ve işlemden önce bildirilir. Randevu sırasında yalnızca kontrol ücreti bulunup bulunmadığı söylenir.
+
+## İletişim
+
+Ararken cihazın türünü, belirtiyi ve bulunduğunuz ilçeyi hazır bulundurun. Kart ya da banka bilgisi istenmez.
+Telefon
+Numara eklenecek
+
+WhatsApp
+Numara eklenecek

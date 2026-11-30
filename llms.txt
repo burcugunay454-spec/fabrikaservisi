@@ -1,0 +1,36 @@
+# Fabrika Servisi
+
+> Buzdolabı, çamaşır, kurutma, bulaşık makinesi ve fırın için yerinde arıza tespiti ve onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
+
+Fabrika Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+
+## Sayfalar
+
+- [Ana sayfa](https://fabrikaservisi.net.tr/): Beyaz Eşya Teknik Servis ve Onarım | Fabrika Servisi
+- [Hakkımızda](https://fabrikaservisi.net.tr/hakkimizda.html)
+- [Gizlilik ve KVKK Aydınlatma Metni](https://fabrikaservisi.net.tr/gizlilik.html)
+- [Çerez Politikası](https://fabrikaservisi.net.tr/cerez-politikasi.html)
+- [Hizmet Koşulları](https://fabrikaservisi.net.tr/hizmet-kosullari.html)
+
+## Ana sayfadaki konular
+
+- Hizmet verilen cihazlar
+- Servis süreci
+- Çalışma ilkelerimiz
+- Belirtiden parçaya
+- Onarmak mı, yenilemek mi?
+- Ücret nasıl oluşur?
+- Önerilen bakım takvimi
+- Kurumsal bilgilendirme
+- Sık sorulan sorular
+- İletişim
+
+## Sık sorulanlar
+
+- Parçayı ben alsam takar mısınız?
+- Model etiketi nerede bulunur?
+- Parça bulunamazsa ne olur?
+- Cihazım garantide, size başvurabilir miyim?
+- Telefonda kesin fiyat alabilir miyim?
+
+Tam metin: https://fabrikaservisi.net.tr/llms-full.txt
