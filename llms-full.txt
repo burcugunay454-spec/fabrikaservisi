@@ -1,21 +1,31 @@
 # Fabrika Servisi
 
-> Buzdolabı, çamaşır, kurutma, bulaşık makinesi ve fırın için yerinde arıza tespiti ve onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
+> Buzdolabı, çamaşır, kurutma, bulaşık makinesi, fırın ve kombi için yerinde arıza tespiti ve onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
 
 Fabrika Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
-Telefon: 0850 305 80 59
+Telefon: 0242 311 14 00
+
+Beyaz eşya ve kombi teknik servisi
 
 # Beyaz eşyada planlı, kayıtlı ve şeffaf servis
 
-Buzdolabı, çamaşır makinesi, kurutma makinesi, bulaşık makinesi ve fırın için yerinde arıza tespiti ve onarım. Her iş aynı sırayla yürür: kontrol, bilgilendirme, onay, uygulama ve belge.
-Ara: 0850 305 80 59 Sürecimizi inceleyin
+Buzdolabı, çamaşır makinesi, kurutma makinesi, bulaşık makinesi, fırın ve kombi için yerinde arıza tespiti ve onarım. Her iş aynı sırayla yürür: kontrol, bilgilendirme, onay, uygulama ve belge.
+Ara: 0242 311 14 00 Sürecimizi inceleyin
 Bağımsız özel teknik servistir. Hiçbir üreticinin fabrikası, yetkili servisi veya bayisi değildir.
+
+Müşteri hizmetleri Ara: 0242 311 14 00
 
 Yerinde tespit Cihaz bulunduğu yerde kontrol edilir.
 Önceden tutar Ücret işlemden önce bildirilir.
 Onaylı işlem Siz onaylamadan onarım başlamaz.
 Yazılı belge Yapılan iş ve ödeme belgelenir.
+
+## Ustalarımız evinizde
+
+Arıza, cihazın bulunduğu yerde ölçülerek bulunur. Alet çantası ve ölçüm cihazı her ziyarette yanımızdadır.
+Kombi bakım ve onarımı Basınç, pompa ve kart kontrolü yerinde yapılır.
+Buzdolabı arıza tespiti Kompresör ve elektrik devresi ölçüm cihazıyla test edilir.
 
 ## Hizmet verilen cihazlar
 
@@ -40,6 +50,11 @@ Kontrol sırası: hava yolu ve filtre, nem sensörü, kayış, ısıtma grubu.
 
 Bardaklar mat çıkıyor, dipte su kalıyor, deterjan kutusu açılmıyor, makine su almıyor.
 Kontrol sırası: filtre, püskürtme kolları, su giriş ventili, yıkama pompası.
+
+### Kombi
+
+Petek ısınmıyor, sıcak su gelmiyor, basınç sürekli düşüyor, kombi arıza koduyla duruyor.
+Kontrol sırası: su basıncı, sirkülasyon pompası, üç yollu vana, eşanjör, elektronik kart.
 
 ### Fırın ve ocak
 
@@ -186,8 +201,14 @@ Garanti sürerken önce üreticinin yetkili servisine başvurmanızı öneririz.
 Telefonda kesin fiyat alabilir miyim?
 Hayır. Ücret, arızanın yerinde tespitinden sonra ve işlemden önce bildirilir. Randevu sırasında yalnızca kontrol ücreti bulunup bulunmadığı söylenir.
 
+## Müşteri hizmetlerimiz sizi dinliyor
+
+Cihazın türünü ve belirtiyi anlatın, size uygun randevu saatini birlikte belirleyelim.
+
+Ara: 0242 311 14 00
+
 ## İletişim
 
 Ararken cihazın türünü, belirtiyi ve bulunduğunuz ilçeyi hazır bulundurun. Kart ya da banka bilgisi istenmez.
 Telefon
-0850 305 80 59
+0242 311 14 00

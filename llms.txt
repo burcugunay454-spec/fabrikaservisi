@@ -1,10 +1,10 @@
 # Fabrika Servisi
 
-> Buzdolabı, çamaşır, kurutma, bulaşık makinesi ve fırın için yerinde arıza tespiti ve onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
+> Buzdolabı, çamaşır, kurutma, bulaşık makinesi, fırın ve kombi için yerinde arıza tespiti ve onarım. Ücret önceden bildirilir. Bağımsız özel teknik servis.
 
 Fabrika Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
-Telefon: 0850 305 80 59
+Telefon: 0242 311 14 00
 
 ## Sayfalar
 
@@ -16,6 +16,7 @@ Telefon: 0850 305 80 59
 
 ## Ana sayfadaki konular
 
+- Ustalarımız evinizde
 - Hizmet verilen cihazlar
 - Servis süreci
 - Çalışma ilkelerimiz
@@ -25,6 +26,7 @@ Telefon: 0850 305 80 59
 - Önerilen bakım takvimi
 - Kurumsal bilgilendirme
 - Sık sorulan sorular
+- Müşteri hizmetlerimiz sizi dinliyor
 - İletişim
 
 ## Sık sorulanlar
